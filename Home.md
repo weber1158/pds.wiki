@@ -16,6 +16,6 @@ Wiki Page|Description
 :--|:--
 [Home](https://github.com/weber1158/pds/wiki/Home)|The page you're on right now
 [Installation](https://github.com/weber1158/pds/wiki/Installation)|Installation instructions
-[Other](https://github.com/weber1158/pds/wiki/Other)|Information on the `other` folder
+[Other](https://github.com/weber1158/pds/wiki/Other)|What's the purpose of the "`other`" folder?
 
 
