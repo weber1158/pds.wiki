@@ -9,7 +9,3 @@ The goal of this project is to make it easy for researchers to quickly access pa
 * speleothems
 * tree rings
 * and more
-
-## Table of Contents
-
-For installation instructions go to [Installation](https://github.com/weber1158/pds/wiki/Installation)
