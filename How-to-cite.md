@@ -1,6 +1,6 @@
 An APA-like citation:
 
-`Weber, Austin M. (2024) Paleo Data Search #.#.# [Software]. GitHub. https://github.com/weber1158/pds`
+`Weber, Austin M. (2024) Paleo Data Search Version #.#.# [Software]. GitHub. https://github.com/weber1158/pds`
 
 For BibLaTeX:
 
