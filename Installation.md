@@ -1,4 +1,3 @@
-# Installation
 ### Follow the instructions below
 1. Download the repository as a .zip file
 
