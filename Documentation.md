@@ -29,3 +29,7 @@ Opens GUI that allows the user to work with the Paleo Data Search API.
 4. Select individual studies from the `Search Results` box to display their details.
    - The study location map will update automatically, as will the `Originator`, `Citation Information`, and `NOAA Study Page` boxes.
 5. Click the blue `Go to study page` button to open the data repository for the selected study in a new window.
+
+**Disclaimer**
+
+The `paleoDataSearch` GUI was designed for use in [MATLAB Online](https://www.mathworks.com/products/matlab-online.html). Using the GUI in the desktop version of MATLAB may result in errors if: (i) the current version is not at least R2024b; and (ii) if the user does not have access to the Mapping Toolbox.
