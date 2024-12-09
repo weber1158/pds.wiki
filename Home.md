@@ -14,8 +14,9 @@ The goal of this project is to make it easy for researchers to quickly access pa
 
 Wiki Page|Description
 :--|:--
-[Home](https://github.com/weber1158/pds/wiki/Home)|The page you're on right now
-[Installation](https://github.com/weber1158/pds/wiki/Installation)|Installation instructions
-[Other](https://github.com/weber1158/pds/wiki/Other)|What's the purpose of the "`other`" folder?
+[Home](https://github.com/weber1158/pds/wiki/Home) | The page you're on right now
+[Documentation](https://github.com/weber1158/pds/wiki/Documentation) | Repository documentation
+[Installation](https://github.com/weber1158/pds/wiki/Installation) | Installation instructions
+[Other](https://github.com/weber1158/pds/wiki/Other) | What's the purpose of the "`other`" folder?
 
 
