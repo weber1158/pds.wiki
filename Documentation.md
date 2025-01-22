@@ -29,6 +29,7 @@ Opens GUI that allows the user to work with the Paleo Data Search API.
 4. Select individual studies from the `Search Results` box to display their details.
    - The study location map will update automatically, as will the `Originator`, `Citation Information`, and `NOAA Study Page` boxes.
 5. Click the blue `Go to study page` button to open the data repository for the selected study in a new window.
+6. In Versions 1.01 and later, there is a `Data Download` button in the bottom right corner of the GUI. Clicking this button will download all of the files for the selected study and save them to your current folder.
 
 **Disclaimer**
 
